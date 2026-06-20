@@ -1,0 +1,22 @@
+*{
+    margin: 10px;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.info{
+    display: flex;
+    gap: 2px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.con{
+    display: flex;
+    gap: 2px;
+    justify-content: space-evenly;
+    align-items: center;
+}
